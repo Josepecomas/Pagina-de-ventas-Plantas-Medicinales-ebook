@@ -1,0 +1,194 @@
+                                           HTML LANDING PAGE PLANTAS MEDICINALES
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El Poder Oculto de las Plantas Medicinales - El Ebook</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
+
+</head>
+<body class="text-gray-800">
+
+    <!-- HERO SECTION -->
+    <header class="bg-white/80 backdrop-blur-sm shadow-md sticky top-0 z-10">
+        <div class="container mx-auto px-6 py-4 text-center">
+            <h2 class="text-2xl font-bold text-teal-600">J.P. Comas Presenta</h2>
+        </div>
+    </header>
+
+    <main>
+        <section class="text-center py-16 md:py-24 px-6 bg-white/50">
+            <div class="container mx-auto">
+                <h1 class="text-4xl md:text-6xl font-black leading-tight mb-4">Descubre el Poder que la Naturaleza Escondió en las Plantas</h1>
+                <p class="text-lg md:text-xl text-gray-600 max-w-3xl mx-auto mb-8">El ebook definitivo que te enseña a usar las 10 plantas medicinales más poderosas para transformar tu bienestar y el de tu familia, de forma 100% natural.</p>
+                <div class="flex justify-center items-center flex-col sm:flex-row">
+                    <a href="#precio" class="cta-button bg-blue-500 text-white font-bold text-lg px-8 py-4 rounded-full shadow-lg mb-4 sm:mb-0 sm:mr-4">
+                        ¡QUIERO MI EBOOK AHORA!
+                    </a>
+                    <div class="text-gray-500">Acceso inmediato</div>
+                </div>
+                <img src="https://i.postimg.cc/nrp3Dvyc/Portada-Reducida-1600px-1.png" alt="Portada del Ebook El Poder Oculto de las Plantas Medicinales" class="max-w-md mx-auto mt-12 rounded-lg shadow-2xl">
+            </div>
+        </section>
+
+        <!-- PROBLEM / HOOK SECTION -->
+        <section class="py-16">
+            <div class="container mx-auto px-6">
+                <h2 class="text-3xl font-bold text-center mb-12">¿Cansado de soluciones temporales y químicos innecesarios?</h2>
+                <div class="grid md:grid-cols-3 gap-8 text-center">
+                    <div class="bg-white/70 backdrop-blur-sm p-6 rounded-lg shadow-lg">
+                        <p class="text-5xl mb-2">🤕</p>
+                        <h3 class="font-bold text-lg mb-2">Malestares recurrentes</h3>
+                        <p class="text-gray-600">Dolores de cabeza, malas digestiones, estrés o insomnio que no desaparecen.</p>
+                    </div>
+                    <div class="bg-white/70 backdrop-blur-sm p-6 rounded-lg shadow-lg">
+                        <p class="text-5xl mb-2">💊</p>
+                        <h3 class="font-bold text-lg mb-2">Dependencia de fármacos</h3>
+                        <p class="text-gray-600">Buscas alternativas más naturales y respetuosas con tu cuerpo.</p>
+                    </div>
+                    <div class="bg-white/70 backdrop-blur-sm p-6 rounded-lg shadow-lg">
+                        <p class="text-5xl mb-2">❓</p>
+                        <h3 class="font-bold text-lg mb-2">Información confusa</h3>
+                        <p class="text-gray-600">Internet está lleno de "remedios" sin fundamento que no sabes si son seguros o efectivos.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- THE AI GENERATOR - UNIQUE VALUE PROPOSITION -->
+        <section class="py-20 bg-white">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                     <p class="text-teal-500 font-bold uppercase">NO ES SOLO UN EBOOK, ES UNA REVOLUCIÓN</p>
+                    <h2 class="text-4xl md:text-5xl font-black mt-2">Presentamos el Generador de Remedios con IA</h2>
+                    <p class="text-lg text-gray-600 max-w-2xl mx-auto mt-4">Imagina tener un herbolario experto disponible para ti 24/7. Esta herramienta exclusiva, solo para compradores del ebook, crea recetas personalizadas al instante.</p>
+                </div>
+                <div class="bg-purple-50 border-2 border-purple-200 rounded-xl p-8 md:flex items-center gap-8">
+                    <div class="md:w-1/2 mb-8 md:mb-0">
+                        <h3 class="text-2xl font-bold text-purple-800 mb-4">¿Cómo funciona? Es magia... basada en ciencia.</h3>
+                        <ol class="list-decimal list-inside space-y-3 text-gray-700">
+                            <li><span class="font-bold">Describe tu malestar:</span> "No puedo dormir", "tengo tos", "me duele el estómago".</li>
+                            <li><span class="font-bold">Elige las plantas que tienes:</span> Selecciona de tu lista de hierbas disponibles.</li>
+                            <li><span class="font-bold">Recibe tu remedio al instante:</span> La IA crea una receta segura y efectiva solo para ti.</li>
+                        </ol>
+                        <p class="mt-6 font-semibold text-purple-700">Es como tener el conocimiento de mil libros y la sabiduría de generaciones de curanderos en un solo clic. <span class="font-bold">Este es el futuro de la medicina natural.</span></p>
+                    </div>
+                    <div class="md:w-1/2">
+                        <div class="bg-white p-6 rounded-lg shadow-lg">
+                             <p class="text-gray-500 text-sm">Ejemplo de la herramienta:</p>
+                             <div class="mt-2">
+                                <label class="font-bold text-gray-700">1. ¿Qué quieres aliviar?</label>
+                                <input type="text" value="Estrés y ansiedad" class="w-full p-2 border rounded mt-1" disabled>
+                             </div>
+                             <div class="mt-4">
+                                <label class="font-bold text-gray-700">2. ¿Qué plantas tienes?</label>
+                                <div class="flex space-x-4 mt-2">
+                                    <span class="bg-green-100 text-green-800 px-3 py-1 rounded-full text-sm">✅ Manzanilla</span>
+                                    <span class="bg-green-100 text-green-800 px-3 py-1 rounded-full text-sm">✅ Lavanda</span>
+                                </div>
+                             </div>
+                             <button class="w-full bg-purple-600 text-white font-bold py-3 rounded-lg mt-6">✨ Crear mi Remedio con IA</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- WHAT'S INSIDE SECTION -->
+        <section class="py-16">
+            <div class="container mx-auto px-6">
+                <h2 class="text-3xl font-bold text-center mb-12">Todo lo que Recibirás con tu Compra</h2>
+                <div class="grid md:grid-cols-2 gap-8 items-center">
+                    <div>
+                        <img src="https://i.postimg.cc/9XY8jn94/Contraportada-Reducida-1600px-1.png" alt="Contenido del Ebook" class="rounded-lg shadow-xl">
+                    </div>
+                    <div class="bg-white/70 backdrop-blur-sm p-8 rounded-lg shadow-lg">
+                        <ul class="space-y-4">
+                            <li class="flex items-start">
+                                <span class="bg-blue-500 text-white rounded-full h-6 w-6 text-center mr-4 mt-1 flex-shrink-0">✓</span>
+                                <div><span class="font-bold">Ebook Completo en PDF:</span> Más de 50 páginas con la guía definitiva de las 10 plantas maestras (manzanilla, jengibre, cúrcuma, lavanda y más).</div>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="bg-blue-500 text-white rounded-full h-6 w-6 text-center mr-4 mt-1 flex-shrink-0">✓</span>
+                                <div><span class="font-bold">Recetas Prácticas:</span> Aprende a preparar infusiones, aceites, ungüentos y baños para aprovechar al máximo cada planta.</div>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="bg-blue-500 text-white rounded-full h-6 w-6 text-center mr-4 mt-1 flex-shrink-0">✓</span>
+                                <div><span class="font-bold">Guía de Cultivo y Conservación:</span> Consejos para tener tu propio botiquín natural en casa y cómo secar y almacenar tus plantas correctamente.</div>
+                            </li>
+                             <li class="flex items-start bg-yellow-100 border border-yellow-300 p-4 rounded-lg">
+                                <span class="bg-yellow-500 text-white rounded-full h-6 w-6 text-center mr-4 mt-1 flex-shrink-0">★</span>
+                                <div><span class="font-bold">BONUS EXCLUSIVO: Acceso de por vida al Generador de Remedios con IA.</span> (Valorado en 47€, ¡GRATIS con tu ebook!)</div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- TESTIMONIALS -->
+        <section class="py-16 bg-white">
+            <div class="container mx-auto px-6">
+                <h2 class="text-3xl font-bold text-center mb-12">Gente Real, Resultados Reales</h2>
+                <div class="testimonial-grid">
+                    <div class="bg-gray-100 p-6 rounded-lg shadow-sm">
+                        <p class="text-gray-600 mb-4">"El generador de IA es simplemente increíble. Tenía dolor de cabeza y algunas hierbas en casa. Me creó una infusión de menta y lavanda que funcionó de maravilla. ¡Vale cada céntimo!"</p>
+                        <p class="font-bold">- Laura G.</p>
+                    </div>
+                    <div class="bg-gray-100 p-6 rounded-lg shadow-sm">
+                        <p class="text-gray-600 mb-4">"Un libro claro, directo y muy práctico. He empezado a cultivar mis propias plantas gracias a los consejos de J.P. Comas. Lo recomiendo al 100%."</p>
+                        <p class="font-bold">- Marcos R.</p>
+                    </div>
+                    <div class="bg-gray-100 p-6 rounded-lg shadow-sm">
+                        <p class="text-gray-600 mb-4">"Compré el ebook por curiosidad y me ha cambiado la vida. Uso las recetas a diario para mí y mis hijos. Es una guía indispensable para cualquier hogar."</p>
+                        <p class="font-bold">- Sofía M.</p>
+                    </div>
+                     <div class="bg-gray-100 p-6 rounded-lg shadow-sm">
+                        <p class="text-gray-600 mb-4">"He sufrido de hinchazón durante años. La infusión de jengibre y menta que recomienda el libro ha sido un antes y un después. Y el generador de IA me dio una receta para cuando me siento más pesado. ¡Increíble!"</p>
+                        <p class="font-bold">- Carlos V.</p>
+                    </div>
+                     <div class="bg-gray-100 p-6 rounded-lg shadow-sm">
+                        <p class="text-gray-600 mb-4">"Siempre quise tener mis propias plantas pero no sabía por dónde empezar. La guía de cultivo es súper sencilla. Ya tengo mi propio romero y menta en el balcón. ¡Me encanta!"</p>
+                        <p class="font-bold">- Elena P.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- PRICING / FINAL CTA -->
+        <section id="precio" class="py-20 bg-gray-800 text-white">
+            <div class="container mx-auto px-6 text-center">
+                <h2 class="text-4xl font-bold mb-4">Consigue Acceso Inmediato a Todo</h2>
+                <p class="text-gray-300 max-w-2xl mx-auto mb-8">Estás a un clic de transformar tu salud con el poder de la naturaleza y la inteligencia artificial. No dejes pasar esta oportunidad.</p>
+                
+                <div class="bg-white text-gray-800 max-w-md mx-auto p-8 rounded-xl shadow-2xl">
+                    <p class="text-xl font-bold mb-2">El Poder Oculto de las Plantas Medicinales</p>
+                    <p class="text-5xl font-black my-4">19,99€</p>
+                    <p class="text-gray-500 mb-6">Pago único. Acceso para siempre.</p>
+                    
+                    <!-- IMPORTANTE: Reemplaza '#' con el enlace de tu plataforma de pago (Gumroad, Hotmart, Stripe, etc.) -->
+                    <a href="#" class="cta-button w-full block bg-blue-500 text-white font-bold text-xl px-8 py-4 rounded-lg shadow-lg">
+                        COMPRAR AHORA Y OBTENER ACCESO
+                    </a>
+                    <p class="text-xs text-gray-400 mt-4">Compra segura. Garantía de satisfacción de 7 días.</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-gray-900 text-white py-8">
+        <div class="container mx-auto px-6 text-center text-sm">
+            <p>&copy; 2025 J.P. Comas. Todos los derechos reservados.</p>
+            <p class="text-gray-400 mt-2">La información de este sitio y del ebook no sustituye el consejo médico profesional. Consulta a tu médico.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
